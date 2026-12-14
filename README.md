@@ -7,6 +7,7 @@ The MOJO 4K website as a fast static site, built for Cloudflare Pages. It replac
 | Path | What it is |
 | --- | --- |
 | `src/site.mjs` | **Edit this first.** Contact details, prices, plan links, payment links and tracking IDs. |
+| `functions/api/invoice.js` | Invoice buttons. Update `LINKS` for crypto and `CARD_LINKS` for credit card using the shared USD price keys. `SITE.map` maps published GBP prices to those keys. |
 | `src/pages/` | Page content (home, pricing, plans, channels, setup guides, referral, contact, legal…). |
 | `public/` | Files copied as-is: CSS, JS, images, `_redirects`, `_headers`, favicon. |
 | `build.mjs` | Builds every page into `dist/`, plus `sitemap.xml` and `robots.txt`. No dependencies. |
